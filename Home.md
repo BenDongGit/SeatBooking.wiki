@@ -3,11 +3,11 @@ When first starting the site the users will go to the home page including button
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/home.png)
 
-they can click one of them, if the user does not login they will be redirected to the login page including register link, we use the identity entity framework to store the users' data:
+they can click one of them, if the user does not login they will be redirected to the login page including register link, we use the identity entity framework to store users' data:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/login.png)
 
-after they successfully login the site they will be redirected to the page they want to go such as seat booking page as below figure:
+after they successfully login the site they will be redirected to which page they want to go to such as seat booking page as below figure:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/bookseat.png)
 
@@ -28,7 +28,7 @@ and the booked seats will turn into red color:
 We use the entity framework as the data access, the application mainly includes 4 tables(identity tables are not included) to store the seat booking data, they are 
 * Meetups table - contains the location and time of the meet
 * Seats table - contains the seat data including owner, transaction
-* Transactions table - contains the transaction data of when and which seat the buyer has booked
+* Transactions table - contains the transaction data when and which seat the buyer has booked
 * Owners table - contains the seat owner data
 
 All of the entity class are in the SeatBookingEntities.cs file, and their mapping relations are defined in SeatBookingContext.cs with fluent API, the data of them can be managed with visual studio Server Explorer as below image:
@@ -41,7 +41,7 @@ If you want to modify the data structure you'd better change the entity class an
 As you know, there's a table for meetups, but we didn't release the feature/page to CRUD meetup although we already added the REST API to do that, every available and valid seat should be contained in one meetup, that also means a meetup is required for each seat, so there's a problem why those seats can be booked when first running the site as there's no meetup available. Actually we create a default meetup at the beginning, please check **InitializeTestSeats** in SeatController method, but this does not make sense since later we'll have plenty of meetups to create, my advice is to expose the meetup CRUD feature in a page ASAP and then remove the **InitializeTestSeats**, the meetup can only be created by the administrator thus the meetup CRUD page or REST API should only be exposed to the administrator.
 
 # REST API
-The project is written in MVC framework, that means every action method could be regarded as REST API, they can be called as you want, but some action methods have authorize attribute which limits the API that can be called successfully only if the user is authorized. Although not convenient, my advice is to add it to all the action methods considering the security, and we can add the authorize data(mainly the user name and password) to HTTP request headers.
+The project is written in MVC framework, that means every action method could be regarded as REST API, they can be called as you want, but some action methods have authorize attribute which limits the API that can be called successfully only if the user is authorized. Although it's not convenient, my advice is to add it to all the action methods considering the security, and we can add the authorize data(mainly the user name and password) to HTTP request headers.
 
 #### API Example
 Below figure is the example for calling the API:
