@@ -3,7 +3,7 @@ When first start the application the users will go to the home page including bu
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/home.png)
 
-They can click one of the buttons, if the user does not login they will be redirected to login page - we use the identity entity framework to store the user data:
+they can click one of the them, if the user does not login they will be redirected to login page - we use the identity entity framework to store the user data:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/login.png)
 
@@ -31,6 +31,6 @@ We use the entity framework as the data access, the application mainly includes 
 * Transactions table - contains the transaction data of when and which seat the buyer has booked
 * Owners table - contains the seat owner data
 
-All of the entity class of them are in SeatBookingEntities.cs file, and their mapping relations are defined in SeatBookingContext.cs with fluent API, The data of them can be managed with visual studio Server Explorer as below image:
+All of the entity class are in the SeatBookingEntities.cs file, and their mapping relations are defined in SeatBookingContext.cs with fluent API, The data of them can be managed with visual studio Server Explorer as below image:
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/server_explorer.png)
 
