@@ -1,36 +1,36 @@
 # Behavior
-When first start the application the users will go to the home page including buttons to book or release a seat as below figure: 
+When first start the site the users will go to the home page including buttons to book or release seat as below figure: 
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/home.png)
 
-they can click one of the them, if the user does not login they will be redirected to login page - we use the identity entity framework to store the user data:
+they can click one of them, if the user does not login they will be redirected to the login page including register page, we use the identity entity framework to store the user data:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/login.png)
 
-After they successfully log in they will be redirected to the specific page as below figure (book seat page here):
+after they successfully login the site they will be redirected to the page they want to go such as seat booking page as below figure:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/bookseat.png)
 
-They can select one seat to book, the unique owner name and email are required for each seat:
+then they can select one or more seats to book, the unique owner name and email are required for each seat:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/chooseseat.png)
 
-After selecting a seat then click book button to submit the change:
+after selecting seats and giving the right owners and emails, the user can then click the book button to book these seats, of course, only four seats can be booked in one transaction:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/booked.png)
 
-The booked seat will turn into red color:
+and the booked seats will turn into red color:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/afterbooked.png)
 
 
 # Entity
-We use the entity framework as the data access, the application mainly includes four tables to store the seat booking data, they are 
+We use the entity framework as the data access, the application mainly includes 4 tables(identity tables are not included) to store the seat booking data, they are 
 * Meetups table - contains the location and time of the meet
 * Seats table - contains the seat data including owner, transaction
 * Transactions table - contains the transaction data of when and which seat the buyer has booked
 * Owners table - contains the seat owner data
 
-All of the entity class are in the SeatBookingEntities.cs file, and their mapping relations are defined in SeatBookingContext.cs with fluent API, The data of them can be managed with visual studio Server Explorer as below image:
+All of the entity class are in the SeatBookingEntities.cs file, and their mapping relations are defined in SeatBookingContext.cs with fluent API, the data of them can be managed with visual studio Server Explorer as below image:
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/server_explorer.png)
 
