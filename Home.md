@@ -3,7 +3,7 @@ When first start the site the users will go to the home page including buttons t
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/home.png)
 
-they can click one of them, if the user does not login they will be redirected to the login page including register page, we use the identity entity framework to store the user data:
+they can click one of them, if the user does not login they will be redirected to the login page including register link, we use the identity entity framework to store the user data:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/login.png)
 
