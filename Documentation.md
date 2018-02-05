@@ -44,7 +44,7 @@ As you know, there's a table for meetups, but we didn't release the feature/page
 The project is written in MVC framework, that means every action method could be regarded as REST API, they can be called as you want, but some action methods have authorize attribute which limits the API that can be called successfully only if the user is authorized. Although it's not convenient, my advice is to add it to all the action methods considering the security, and we can add the authorize data(mainly the user name and password) to HTTP request headers.
 
 #### API Example
-Below figure is the example for calling the API:
+Below figure is the example for calling the API(the URL, such as HTTP GET, should be base URL + "/controller/action/query parameters"):
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/api.png)
 
