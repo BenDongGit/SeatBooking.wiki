@@ -35,3 +35,7 @@ All of the entity class are in the SeatBookingEntities.cs file, and their mappin
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/server_explorer.png)
 
+If you want to modify the data structure you'd better change the entity class and the mapping relations, and then use the entity framework migration feature to generate the new structure as you want.
+
+# Issue to claim
+As you know, there's a table of meetups, but we didn't release the feature/page to CRUD meetup although we already added the REST API to to do that, every available and valid seat should be contained in one meetup, that also means a meetup is required for each seat, so there's a problem that why those seats can be booked when first running the site as there's no meetup available. Actually we create a default meetup at the beginning, please check **InitializeTestSeats** in SeatController method, but this does not make sense since later we'll have plenty of meetups to create, it's best to expose the meetup CRUD feature ASAP 
