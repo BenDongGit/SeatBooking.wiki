@@ -32,5 +32,6 @@ We use the entity framework as the data access, the application mainly includes 
 * Owners table - contains the seat owner data
 
 All of the entity class are in the SeatBookingEntities.cs file, and their mapping relations are defined in SeatBookingContext.cs with fluent API, the data of them can be managed with visual studio Server Explorer as below image:
+
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/server_explorer.png)
 
