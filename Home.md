@@ -1,5 +1,5 @@
 # Behavior
-When first start the site the users will go to the home page including buttons to book or release seat as below figure: 
+When first starting the site the users will go to the home page including buttons to book or release seat as below figure: 
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/home.png)
 
