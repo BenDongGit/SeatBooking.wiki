@@ -7,7 +7,7 @@ they can click one of them, if the user does not login they will be redirected t
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/login.png)
 
-after they successfully login the site they will be redirected to which page they want to go to such as seat booking page as below figure:
+after they successfully login the site they will be redirected to the page they want to go to such as seat booking page as below figure:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/bookseat.png)
 
