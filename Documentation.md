@@ -11,11 +11,11 @@ after they successfully login the site they will be redirected to the page they 
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/bookseat.png)
 
-then they can select one or more seats to book, the unique owner name and email are required for each seat:
+then they can select one or more seats to book, the unique owner name and email are required for each seat, as below figure, after the user input the write owner name and the email, the seat will be selected:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/chooseseat.png)
 
-after selecting seats and giving the right owners and emails, the user can then click the book button to book these seats, of course, only four seats can be booked in one transaction:
+after selecting seats and giving the right owners and emails, then the user can click the book button to book the seats they selected, of course, only four seats can be booked in one transaction:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/booked.png)
 
