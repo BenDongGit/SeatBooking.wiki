@@ -23,6 +23,7 @@ and the booked seats will turn into red color:
 
 ![](https://github.com/BenDongGit/SeatBooking/blob/master/SeatBookingSystem/SeatBookingSystem/Content/Images/afterbooked.png)
 
+They can also go to the release page to release the seats they already booked, the similar behavior as booking seats, select the seats they want to release, and then click release button, the booked seats then will be released.
 
 # Entity
 We use the entity framework as the data access, the application mainly includes 4 tables(identity tables are not included) to store the seat booking data, they are 
